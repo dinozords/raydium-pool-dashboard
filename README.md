@@ -46,6 +46,57 @@ amountB = L × (√p - √pL)
 
 ---
 
+# 📊 Raydium Pool Dashboard
+
+Интерактивный дашборд для анализа позиций в Concentrated Liquidity Market Maker (CLMM) пулах Raydium на Solana.
+
+## 🚀 Быстрый старт
+
+```bash
+npm install
+npm run dev
+```
+
+Откройте http://localhost:3000 в браузере.
+
+## 📖 Документация
+
+- **[DASHBOARD_GUIDE.md](./DASHBOARD_GUIDE.md)** - Полное руководство по использованию дашборда
+- **[HEDGING_FORMULA.md](./HEDGING_FORMULA.md)** - Формулы для программирования стратегии хеджирования
+- **[TICK_SPACING_EXPLANATION.md](./TICK_SPACING_EXPLANATION.md)** - Объяснение Tick Spacing в CLMM
+
+## 🎯 Основные возможности
+
+- ✅ Загрузка данных пула из Raydium API
+- ✅ Моделирование позиции (SOL/USDC)
+- ✅ Расчет ребалансировки по формулам CLMM
+- ✅ Визуализация изменения SOL при изменении цены
+- ✅ Таблица ребалансировки для различных процентных изменений (до 20%)
+- ✅ Стратегия хеджирования с уровнями наращивания/сокращения шорта
+- ✅ Информация о Tick Spacing и минимальном шаге цены
+- ✅ Сравнение с официальным UI Raydium
+
+## 📐 Формулы CLMM
+
+Используются точные формулы из смарт-контракта Raydium:
+
+```
+amountA = L × (1/√p - 1/√pH)
+amountB = L × (√p - √pL)
+```
+
+Где L — liquidity, p — цена, pL/pH — границы диапазона.
+
+## 🔧 Технологии
+
+- React + TypeScript + Vite
+- Tailwind CSS
+- Recharts (графики)
+- Axios (HTTP запросы)
+- @solana/web3.js (Solana RPC)
+
+---
+
 # Raydium Pool Dashboard (Legacy)
 
 Веб-приложение для анализа позиций в concentrated liquidity пулах Raydium на Solana.
