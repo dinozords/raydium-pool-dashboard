@@ -1,0 +1,12 @@
+{
+  "poolId": "3nMFwZXwY1s1M5s8vYAHqd4wGs4iSxXE4LRoUMMYqEgF",
+  "request": {
+    "method": "GET",
+    "url": "https://api.raydium.io/v2/main/info?poolId=3nMFwZXwY1s1M5s8vYAHqd4wGs4iSxXE4LRoUMMYqEgF"
+  },
+  "result": {
+    "liquidity": 2029206308.30,
+    "volume24h": 713397127.09,
+    "totalvolume": 1165265947412.11
+  }
+}
